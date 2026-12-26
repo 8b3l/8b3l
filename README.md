@@ -1,6 +1,8 @@
 # Ammar Bassam Saleh
 
-I build computer vision applications and Python APIs. I'm a final-year Computer Engineering student at Bartın University in Türkiye, open to junior computer vision and Python backend roles in Saudi Arabia and Qatar.
+I'm a final-year Computer Engineering student at Bartın University, specializing in computer vision, machine learning, and Python backend development. I build real-time video analytics systems and AI-powered APIs.
+
+Currently seeking junior AI, Computer Vision, and Backend Engineering opportunities across the GCC. Open to relocation.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/ammarsaleh11)
 
